@@ -1,0 +1,33 @@
+처음 [[-0.0, 0.18, -0.27], [-0.25, -0.13, 0.09], [-0.01, 0.26, -0.03]]
+학습 뒤 [[-1.002, -0.002, 1.005], [-1.995, 0.001, 1.993], [-1.004, 0.001, 1.003]] 손실 8.510268344252836e-06 최대 차이 0.006995439529418945
+3x3 한 겹 영역 3 x 3 파라미터 9 채널64(편향 없음) 36864
+3x3 두 겹 영역 5 x 5 파라미터 18 채널64(편향 없음) 73728
+3x3 세 겹 영역 7 x 7 파라미터 27 채널64(편향 없음) 110592
+5x5 한 겹 영역 5 x 5 파라미터 25 채널64(편향 없음) 102400
+7x7 한 겹 영역 7 x 7 파라미터 49 채널64(편향 없음) 200704
+3x3-풀링-3x3-3x3 영역 12 x 12 파라미터 27 채널64(편향 없음) 110592
+세 겹 가운데행 [7.0, 21.0, 42.0, 49.0, 42.0, 21.0, 7.0] 모서리 1.0 3x3 중심이 차지하는 비중 0.49519890546798706
+평균 25.0 최대 100.0
+고른 25: 평균 25.0 최대 25.0
+기본 64 73728 병목 256-64-64-256 [16384, 36864, 16384] 69632 기본 256 1179648
+resnet18  파라미터  11,689,512 곱셈-덧셈 1.81G 가중치 층 21
+resnet34  파라미터  21,797,672 곱셈-덧셈 3.66G 가중치 층 37
+resnet50  파라미터  25,557,032 곱셈-덧셈 4.09G 가중치 층 54
+resnet101 파라미터  44,549,160 곱셈-덧셈 7.80G 가중치 층 105
+resnet152 파라미터  60,192,808 곱셈-덧셈 11.51G 가중치 층 156
+vgg11     파라미터 132,863,336 곱셈-덧셈 7.61G 가중치 층 11
+vgg16     파라미터 138,357,544 곱셈-덧셈 15.47G 가중치 층 16
+vgg19     파라미터 143,667,240 곱셈-덧셈 19.63G 가중치 층 19
+vgg19_bn  파라미터 143,678,248 곱셈-덧셈 19.63G 가중치 층 19
+펼치기 머리 7*7*512→4096 102764544 VGG16 머리 123642856 평균풀링 머리 512→1000 513000
+(1, 128, 28, 28)
+그대로 The size of tensor a (28) must match the size of tensor b (56) at non-singleton dimension 3
+보폭만 The size of tensor a (128) must match the size of tensor b (64) at non-singleton dimension 1
+채널만 The size of tensor a (28) must match the size of tensor b (56) at non-singleton dimension 3
+둘 다 OK
+1채널 지름길: (1, 128, 28, 28)
+224 마지막 특징지도 (1, 512, 7, 7) ['ResNet (1, 1000)', 'VGG+적응풀링 (1, 1000)', 'VGG 펼치기 (1, 1000)']
+64 마지막 특징지도 (1, 512, 2, 2) ['ResNet (1, 1000)', 'VGG+적응풀링 (1, 1000)', 'VGG 펼치기 오류: mat1 and mat2 shapes cannot be multiplied (1x2048 and 25088x4096)']
+32 마지막 특징지도 (1, 512, 1, 1) ['ResNet (1, 1000)', 'VGG+적응풀링 (1, 1000)', 'VGG 펼치기 오류: mat1 and mat2 shapes cannot be multiplied (1x512 and 25088x4096)']
+16 마지막 특징지도 (1, 512, 1, 1) ['ResNet (1, 1000)', 'VGG+적응풀링 오류: Given input size: (512x1x1). Calculated output size: (512x0x0). Output size is too small', 'VGG 펼치기 오류: Given input size: (512x1x1). Calculated output size: (512x0x0). Output size is too small']
+8 마지막 특징지도 (1, 512, 1, 1) ['ResNet (1, 1000)', 'VGG+적응풀링 오류: Given input size: (512x1x1). Calculated output size: (512x0x0). Output size is too small', 'VGG 펼치기 오류: Given input size: (512x1x1). Calculated output size: (512x0x0). Output size is too small']

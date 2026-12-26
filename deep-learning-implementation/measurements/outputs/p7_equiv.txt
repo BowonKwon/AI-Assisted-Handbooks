@@ -1,0 +1,41 @@
+출력 크기 범위 7.2392191886901855 torch.Size([8, 1000])
+== torch.float32
+같은 모델 두 번                                  max|d|=0.00e+00 rel=0.0e+00 equal=True default=True atol1e-5=True rtol1e-3/atol1e-5=True
+손으로 푼 판(같은 연산 순서)                          max|d|=0.00e+00 rel=0.0e+00 equal=True default=True atol1e-5=True rtol1e-3/atol1e-5=True
+한 장씩 넣어 이어 붙임                              max|d|=2.86e-06 rel=4.0e-07 equal=False default=False atol1e-5=True rtol1e-3/atol1e-5=True
+스레드 1 vs 8                                 max|d|=0.00e+00 rel=0.0e+00 equal=True default=True atol1e-5=True rtol1e-3/atol1e-5=True
+합성곱+배치정규화를 합친 판                            max|d|=8.82e-06 rel=1.2e-06 equal=False default=False atol1e-5=True rtol1e-3/atol1e-5=True
+[버그] 마지막 블록 안쪽 ReLU 빠뜨림                    max|d|=1.94e+01 rel=2.7e+00 equal=False default=False atol1e-5=False rtol1e-3/atol1e-5=False
+[버그] 배치정규화 eps 1e-5→1e-3                   max|d|=6.93e-01 rel=9.6e-02 equal=False default=False atol1e-5=False rtol1e-3/atol1e-5=False
+[버그] 배치정규화 eps 1e-5→1.1e-5                 max|d|=7.34e-04 rel=1.0e-04 equal=False default=False atol1e-5=False rtol1e-3/atol1e-5=False
+[버그] eval() 빠뜨림                            max|d|=1.14e+01 rel=1.6e+00 equal=False default=False atol1e-5=False rtol1e-3/atol1e-5=False
+어텐션 손구현 vs 내장                              max|d|=7.15e-07 rel=3.9e-07 equal=False default=False atol1e-5=True rtol1e-3/atol1e-5=True
+[버그] GELU 근사식(tanh) vs 정확식                 max|d|=4.73e-04 rel=4.2e-05 equal=False default=False atol1e-5=False rtol1e-3/atol1e-5=False
+[버그] 층 정규화 eps 1e-5 vs 1e-6                max|d|=2.62e-06 rel=7.0e-07 equal=False default=True atol1e-5=True rtol1e-3/atol1e-5=True
+== torch.float64
+같은 모델 두 번                                  max|d|=0.00e+00 rel=0.0e+00 equal=True default=True atol1e-5=True rtol1e-3/atol1e-5=True
+손으로 푼 판(같은 연산 순서)                          max|d|=0.00e+00 rel=0.0e+00 equal=True default=True atol1e-5=True rtol1e-3/atol1e-5=True
+한 장씩 넣어 이어 붙임                              max|d|=4.44e-15 rel=6.1e-16 equal=False default=True atol1e-5=True rtol1e-3/atol1e-5=True
+스레드 1 vs 8                                 max|d|=4.44e-15 rel=6.1e-16 equal=False default=True atol1e-5=True rtol1e-3/atol1e-5=True
+합성곱+배치정규화를 합친 판                            max|d|=7.33e-15 rel=1.0e-15 equal=False default=True atol1e-5=True rtol1e-3/atol1e-5=True
+[버그] 마지막 블록 안쪽 ReLU 빠뜨림                    max|d|=1.94e+01 rel=2.7e+00 equal=False default=False atol1e-5=False rtol1e-3/atol1e-5=False
+[버그] 배치정규화 eps 1e-5→1e-3                   max|d|=6.94e-01 rel=9.6e-02 equal=False default=False atol1e-5=False rtol1e-3/atol1e-5=False
+[버그] 배치정규화 eps 1e-5→1.1e-5                 max|d|=7.40e-04 rel=1.0e-04 equal=False default=False atol1e-5=False rtol1e-3/atol1e-5=False
+[버그] eval() 빠뜨림                            max|d|=1.14e+01 rel=1.6e+00 equal=False default=False atol1e-5=False rtol1e-3/atol1e-5=False
+어텐션 손구현 vs 내장                              max|d|=1.33e-15 rel=8.7e-16 equal=False default=True atol1e-5=True rtol1e-3/atol1e-5=True
+[버그] GELU 근사식(tanh) vs 정확식                 max|d|=4.73e-04 rel=3.5e-05 equal=False default=False atol1e-5=False rtol1e-3/atol1e-5=False
+[버그] 층 정규화 eps 1e-5 vs 1e-6                max|d|=2.43e-06 rel=6.2e-07 equal=False default=True atol1e-5=True rtol1e-3/atol1e-5=True
+LSTM 셀 200번 반복 vs nn.LSTM                  max|d|=1.19e-07 rel=2.4e-07 equal=False default=False atol1e-5=True rtol1e-3/atol1e-5=True
+== ModuleList/Sequential
+['0.weight', '0.bias', '2.weight', '2.bias'] ['0.weight', '0.bias', '2.weight', '2.bias']
+NotImplementedError Module [ModuleList] is missing the required "forward" function
+params 30 30
+TypeError Two.forward() missing 1 required positional argument: 'n'
+A vgg11 features 9220480 head 123642856 total 132863336 torchvision 132863336 첫 선형층 102764544
+B vgg13 features 9404992 head 123642856 total 133047848 torchvision 133047848 첫 선형층 102764544
+D vgg16 features 14714688 head 123642856 total 138357544 torchvision 138357544 첫 선형층 102764544
+E vgg19 features 20024384 head 123642856 total 143667240 torchvision 143667240 첫 선형층 102764544
+(1, 64, 112, 112) (1, 128, 56, 56) (1, 256, 28, 28) (1, 512, 14, 14) (1, 512, 7, 7) 
+real	0m20.988s
+user	0m0.000s
+sys	0m0.015s

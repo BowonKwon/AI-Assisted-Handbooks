@@ -1,0 +1,11 @@
+전처리 ImageClassification(
+    crop_size=[224]
+    resize_size=[256]
+    mean=[0.485, 0.456, 0.406]
+    std=[0.229, 0.224, 0.225]
+    interpolation=InterpolationMode.BILINEAR
+)
+cifar10 (1000, 3, 224, 224) (1000, 3, 224, 224) 원값 평균 [0.49, 0.483, 0.446] 표준편차 [0.24, 0.237, 0.257]
+정규화 뒤 채널 평균 [0.023, 0.12, 0.176] 표준편차 [1.047, 1.058, 1.14]
+DIST cifar10 ['bn1 0.269', 'layer1 0.226', 'layer2 0.275', 'layer3 0.064', 'layer4 0.210']
+PROBE cifar10 사전학습 0.7918 ± 0.0037 무작위 초기값 0.3360

@@ -1,0 +1,36 @@
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (719 > 512). Running this sequence through the model will result in indexing errors
+[transformers] The tokenizer you are loading from 'bert-base-multilingual-uncased' with an incorrect regex pattern: https://huggingface.co/mistralai/Mistral-Small-3.1-24B-Instruct-2503/discussions/84#69121093e8b480e709447d5e. This will lead to incorrect tokenization. You should set the `fix_mistral_regex=True` flag when loading this tokenizer to fix this issue.
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (786 > 512). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (612 > 512). Running this sequence through the model will result in indexing errors
+[transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (575 > 512). Running this sequence through the model will result in indexing errors
+조문 3789 Counter({'상법': 1140, '민법': 1108, '형사소송법': 595, '민사소송법': 517, '형법': 384, '행정소송법': 45})
+어절 수 중앙값 24 90% 64 최대 662
+
+## bert-base-uncased 어휘 30522
+47 ᄐ ##ᅳ ##ᆨ ##ᄒ ##ᅥ ##ᄇ ##ᅡ ##ᆯ ##ᄆ ##ᅧ ##ᆼ ##ᄋ ##ᅴ [UNK] [UNK] ᄌ ##ᅥ ##ᆨ ##ᄒ ##ᅧ [UNK] ᄉ ##ᅡ ##ᄒ ##ᅡ ##ᆼ ##ᄋ ##ᅦ ᄋ ##ᅴ ##ᄒ ##ᅡ ##ᄋ ##ᅧ ᄌ ##ᅥ ##ᆼ ##ᄒ ##ᅡ ##ᄋ ##ᅧ ##ᄌ ##ᅵ ##ᆫ ##ᄃ ##ᅡ .
+29 ᄉ ##ᅩ ##ᆫ ##ᄒ ##ᅢ ##ᄇ ##ᅢ ##ᄉ ##ᅡ ##ᆼ ##ᄋ ##ᅢ ##ᆨ ##ᄋ ##ᅳ ##ᆯ ᄉ ##ᅡ ##ᆫ ##ᄌ ##ᅥ ##ᆼ ##ᄒ ##ᅡ ##ᆯ ᄉ ##ᅮ [UNK] .
+7 the patent ##ee shall prove infringement .
+조문 758 개: 어절당 조각 5.91 모르는 조각 4.51%
+번호 [1461, 30011, 30021, 30005, 30007, 29996, 30007, 29997, 30006, 30025, 29999, 30007, 30020, 29999, 30017, 30022, 1461, 30006, 30021, 30000, 30008, 30025, 30005, 30006, 30022, 1461, 30014, 100, 1012]
+
+## bert-base-multilingual-uncased 어휘 105879
+36 ᄐ ##ᅳ ##ᆨ ##ᄒ ##ᅥ ##발 ##명의 ᄇ ##ᅩ ##호 ##버 ##ᆷ ##위 ##는 ᄎ ##ᅥ ##ᆼ ##구 ##버 ##ᆷ ##위에 ᄌ ##ᅥ ##ᆨ ##혀 있는 ᄉ ##ᅡ ##항 ##에 의 ##하여 정 ##하여 ##진다 .
+14 ᄉ ##ᅩᆫ ##해 ##배 ##상 ##ᄋ ##ᅢᆨ을 ᄉ ##ᅡᆫ ##정 ##할 수 없다 .
+9 the patente ##e shall prove inf ##ringe ##ment .
+조문 758 개: 어절당 조각 3.25 모르는 조각 0.00%
+번호 [1172, 59552, 14840, 71801, 15046, 97080, 84105, 1172, 26646, 17861, 15168, 13197, 38919, 119]
+
+## kykim/bert-kor-base 어휘 42000
+18 특허 ##발 ##명의 보호 ##범위 ##는 청구 ##범위 ##에 적혀 있는 사항 ##에 의하여 정 ##하여 ##진다 .
+8 손해 ##배상 ##액을 산정 ##할 수 없다 .
+14 the pa ##te ##nt ##ee sh ##all pro ##ve inf ##ri ##ng ##ement .
+조문 758 개: 어절당 조각 1.84 모르는 조각 2.61%
+번호 [25966, 39045, 20002, 41633, 8150, 5099, 14390, 2016]
+
+## monologg/koelectra-small-v3-discriminator 어휘 35000
+23 특허 ##발 ##명 ##의 보호 ##범 ##위 ##는 청구 ##범 ##위 ##에 적혀 있 ##는 사항 ##에 의하 ##여 정하 ##여 ##진다 .
+9 손해배상 ##액 ##을 산정 ##할 수 없 ##다 .
+13 The pat ##ent ##ee sh ##all pro ##ve in ##f ##ring ##ement .
+조문 758 개: 어절당 조각 2.37 모르는 조각 0.02%
+번호 [30036, 4087, 4292, 12848, 4519, 2967, 3123, 4176, 18]
+kykim 번호를 koelectra 로 되돌리면: 통운 소름 식당깝 갇혀 감

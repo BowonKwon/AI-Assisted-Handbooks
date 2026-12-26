@@ -1,0 +1,17 @@
+채운 텐서 [[11, 12, 0, 0], [21, 22, 23, 24], [31, 32, 33, 0]]
+data [21, 31, 11, 22, 32, 12, 23, 33, 24] batch_sizes [3, 3, 2, 1] sorted [1, 2, 0]
+RuntimeError `lengths` array must be sorted in decreasing order when `enforce_sorted` is True. You can pass `enforce_sorted=False` to pack_padded_sequence and/or pack_sequence to sidestep this requirement if you d
+채운 칸 0 안 넘김: 차이 0.0 코사인 1.0 넘김: 최대차 0.0
+채운 칸 1 안 넘김: 차이 0.454 코사인 0.899 넘김: 최대차 0.0
+채운 칸 5 안 넘김: 차이 0.862 코사인 0.578 넘김: 최대차 0.0
+채운 칸 20 안 넘김: 차이 0.9 코사인 0.551 넘김: 최대차 0.0
+채운 칸 100 안 넘김: 차이 0.9 코사인 0.551 넘김: 최대차 0.0
+골라내기 vs 압축 allclose True 5.960464477539063e-08
+양방향 역방향 상태: 안 넘김과의 차이 0.0016299188137054443
+기본 출력 (4, 10, 16) 마지막 상태 (1, 4, 16)
+양방향 출력 (4, 10, 32) 마지막 상태 (2, 4, 16)
+2층 양방향 출력 (4, 10, 32) 마지막 상태 (4, 4, 16)
+batch_first 빠뜨림: 오류 없이 (4, 10, 16)
+은닉 64 RNN 12416 GRU 37248 LSTM 49664 GRU/LSTM 0.75
+은닉 128 RNN 33024 GRU 99072 LSTM 132096 GRU/LSTM 0.75
+은닉 256 RNN 98816 GRU 296448 LSTM 395264 GRU/LSTM 0.75

@@ -1,0 +1,5 @@
+hymenoptera bn1 하한 0.17 하한 없음 0.058 걸린 채널 3 저장 분산 최소 1.0e-13
+hymenoptera layer1 하한 0.025 하한 없음 0.025 걸린 채널 0 저장 분산 최소 1.7e-02
+hymenoptera layer2 하한 0.007 하한 없음 0.007 걸린 채널 0 저장 분산 최소 1.3e-02
+hymenoptera layer3 하한 0.035 하한 없음 0.035 걸린 채널 0 저장 분산 최소 5.0e-03
+hymenoptera layer4 하한 0.145 하한 없음 0.145 걸린 채널 0 저장 분산 최소 9.5e-03

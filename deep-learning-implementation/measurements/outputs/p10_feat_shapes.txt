@@ -1,0 +1,11 @@
+전처리 ImageClassification(
+    crop_size=[224]
+    resize_size=[256]
+    mean=[0.485, 0.456, 0.406]
+    std=[0.229, 0.224, 0.225]
+    interpolation=InterpolationMode.BILINEAR
+)
+shapes (600, 3, 224, 224) (150, 3, 224, 224) 원값 평균 [0.759, 0.755, 0.764] 표준편차 [0.329, 0.333, 0.323]
+정규화 뒤 채널 평균 [1.198, 1.337, 1.593] 표준편차 [1.436, 1.487, 1.434]
+DIST shapes ['bn1 0.699', 'layer1 0.523', 'layer2 0.194', 'layer3 0.363', 'layer4 0.400']
+PROBE shapes 사전학습 1.0000 ± 0.0000 무작위 초기값 0.8067

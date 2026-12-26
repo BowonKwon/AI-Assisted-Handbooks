@@ -1,0 +1,17 @@
+A03 pack_sequence → torch.Size([1, 2, 3])
+K04b 3D conv → torch.Size([6, 26, 26])
+K04c → tensor([2., 2., 2.])
+K04d → NameError: name 'np' is not defined
+K07b ±0 → (True, True)
+A21 8장 → RuntimeError: mat1 and mat2 shapes cannot be multiplied (4096x1 and 512x1000)
+A21 1장 → RuntimeError: mat1 and mat2 shapes cannot be multiplied (512x1 and 512x1000)
+8.9 train 1장 8px → ValueError: Expected more than 1 value per channel when training, got input size torch.Size([1, 128, 1, 1])
+8.9 train 4장 8px → torch.Size([4, 1000])
+8.9 eval → torch.Size([1, 1000])
+A32 → IndexError: index out of range in self
+A35 빈 문장 → RuntimeError: Length of all samples has to be greater than 0, but found an element in 'lengths' that is <= 0
+A35 전부 가림 → tensor([[nan, nan, nan]])
+K09d dim3 → RuntimeError: The expanded size of the tensor (1) must match the existing size (2) at non-singleton dimension 1.  Target siz
+A64 → [0.001, 0.0055, 0.01, 0.0055, 0.001]
+A43 → ['momentum_buffer']
+A37 LSTM → True

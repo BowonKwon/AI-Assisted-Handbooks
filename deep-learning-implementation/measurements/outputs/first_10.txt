@@ -1,0 +1,4 @@
+변환 후 (1, 28, 28)
+배치 차원 없이: RuntimeError mat1 and mat2 shapes cannot be multiplied (32x49 and 1568x10)
+unsqueeze 후 (1, 1, 28, 28)
+출력 (10,) 합 1.0 흰 바탕 평균 1.0

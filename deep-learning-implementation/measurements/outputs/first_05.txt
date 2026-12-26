@@ -1,0 +1,13 @@
+[A1] len 2000 classes ['cat', 'dog'] x (3, 64, 64) y 0
+[order] TypeError: img should be Tensor Image. Got <class 'PIL.PngImagePlugin.PngImageFile'>
+[resize] Resize(64) on 200x100 -> (128, 64)  Resize((64,64)) -> (64, 64)
+[load] lazy     준비 0.05±0.05s  1바퀴 2.04±0.29s  2바퀴 1.68±0.12s
+[load] preload  준비 0.97±0.16s  1바퀴 0.61±0.17s  2바퀴 0.62±0.22s
+[workers] num_workers=0: 1바퀴 1.53±0.09s (반복 3)
+[workers] num_workers=2: 1바퀴 10.73±0.57s (반복 3)
+[workers] num_workers=4: 1바퀴 18.33±0.32s (반복 3)
+[workers] num_workers=4 persistent, 2바퀴째: 0.50±0.01s
+
+real	2m59.667s
+user	0m0.218s
+sys	0m0.327s

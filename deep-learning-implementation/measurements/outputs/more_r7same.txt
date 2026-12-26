@@ -1,0 +1,6 @@
+어텐션 float32 7.15e-07 equal False allclose False
+어텐션 float64 1.22e-15 equal False allclose True
+GELU 근사 float32 4.73e-04 equal False allclose False
+GELU 근사 float64 4.73e-04 equal False allclose False
+층정규화 eps float32 2.62e-06 equal False allclose True
+층정규화 eps float64 2.62e-06 equal False allclose True
