@@ -1,0 +1,3 @@
+big의 풀링 수 점검
+p8_lr.py ['MaxPool2d', 'MaxPool2d', 'AdaptiveAvgPool2d'] 27
+p8_lrbn.py ['MaxPool2d', 'MaxPool2d', 'AdaptiveAvgPool2d'] 37

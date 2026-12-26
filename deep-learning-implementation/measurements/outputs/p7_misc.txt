@@ -1,0 +1,8 @@
+['conv1', 'bn1', 'relu', 'maxpool', 'layer1', 'layer2', 'layer3', 'layer4', 'avgpool', 'fc']
+RuntimeError mat1 and mat2 shapes cannot be multiplied (512x1 and 512x1000)
+펼치기 끼움 True ['0.weight', '1.weight', '1.bias'] ['conv1.weight', 'bn1.weight', 'bn1.bias']
+_IncompatibleKeys(missing_keys=['extra.weight', 'extra.bias'], unexpected_keys=[])
+Error(s) in loading state_dict for R2:
+	Missing key(s) in state_dict: "extra.weight", "extra.bias". 
+같은 층 세 번 6 6
+['conv.weight', 'conv.bias'] Conv2d(1, 2, kernel_size=(3, 3), stride=(1, 1))

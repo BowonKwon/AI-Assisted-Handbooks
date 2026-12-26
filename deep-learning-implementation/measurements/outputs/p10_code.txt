@@ -1,0 +1,18 @@
+ImageClassification(
+    crop_size=[224]
+    resize_size=[256]
+    mean=[0.485, 0.456, 0.406]
+    std=[0.229, 0.224, 0.225]
+    interpolation=InterpolationMode.BILINEAR
+)
+torch.Size([2, 2]) 512
+없던 층을 붙여도 출력 같음 True 파라미터에는 들어감 True
+extra grad None
+Conv2d(64, 64, kernel_size=(3, 3), stride=(1, 1), padding=(1, 1), bias=False) ['conv1', 'bn1', 'relu', 'maxpool', 'layer1', 'layer2', 'layer3', 'layer4', 'avgpool', 'fc']
+BN 모듈단위 40 이름 bn 34 ['layer2.0.downsample.1.weight', 'layer2.0.downsample.1.bias', 'layer3.0.downsample.1.weight', 'layer3.0.downsample.1.bias'] 9600
+1026 11176512
+frozen conv1 그대로 True bn1 이동평균 그대로 False 초 0.4
+lr0 conv1 그대로 True bn1 이동평균 그대로 False 초 1.21
+머리 같음 True
+ValueError The parameter 'num_classes' expected value 1000 but got 2 instead.
+Identity torch.Size([2, 512])

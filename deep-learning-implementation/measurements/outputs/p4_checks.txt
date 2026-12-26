@@ -1,0 +1,17 @@
+torch 2.14.0+cpu
+[idx] (3, 28, 28) (1, 3, 28, 28) (4, 28, 28) (4, 1, 28, 28)
+[ng/eval] mode=train no_grad=False 같은출력=False 그래프=True
+[ng/eval] mode=train no_grad=True  같은출력=False 그래프=False
+[ng/eval] mode=eval  no_grad=False 같은출력=True  그래프=True
+[ng/eval] mode=eval  no_grad=True  같은출력=True  그래프=False
+[inplace] RuntimeError: one of the variables needed for gradient computation has been modified by an inplace operation: [torch
+[inplace-leaf] RuntimeError: a leaf Variable that requires grad is being used in an in-place operation
+[numpy] from_numpy: [7.0, 0.0, 0.0]  tensor(): [0.0, 0.0, 0.0]
+[softmax] CE=0.2413 log_softmax+nll=0.2413 softmax후CE=0.7017
+[grad] backward 1회 후 grad=2.0
+[grad] backward 2회 후 grad=4.0
+[grad] backward 3회 후 grad=6.0
+[grad] 두 경로 d/dp(2p+p^2) at 3 = 8.0
+[register] list: 0  ModuleList: 30
+[super] AttributeError: cannot assign module before Module.__init__() call
+[partial] body 바뀜: False  head 바뀜: True  body.grad 있음: True
