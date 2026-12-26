@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI-Assisted Handbooks</title>
+<script>(function(){var q=new URLSearchParams(location.search).get("theme"),s=null;try{s=localStorage.getItem("aah-theme")}catch(e){}s=q||s;if(s==="light"||s==="dark")document.documentElement.setAttribute("data-theme",s)})()</script>
 <meta name="description" content="생성형 AI와 함께 엮은 자습서 여섯 권 — Agentic AI 논문 읽기, 실전편, AI 인프라와 반도체, 법률가를 위한 LLM 위키, 법률가를 위한 블록체인, 법률가를 위한 인공지능 코딩 자습서. Study handbooks compiled with generative AI.">
 <meta property="og:title" content="AI-Assisted Handbooks">
 <meta property="og:description" content="생성형 AI와 함께 엮은 자습서 여섯 권 · Six study handbooks, each with an English edition.">
@@ -70,13 +71,15 @@ a{color:inherit}
 .mark i{display:grid;grid-template-columns:repeat(2,7px);gap:2px}
 .mark i b{width:7px;height:7px;border-radius:1.5px}
 .tools{display:flex;gap:8px;align-items:center}
-.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:2px;background:var(--paper)}
-.seg button{font:600 12.5px/1 var(--sans);letter-spacing:.04em;border:0;background:none;color:var(--ink-3);padding:7px 11px;border-radius:999px;cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
-.gh{font:600 12.5px/1 var(--sans);text-decoration:none;color:var(--ink-2);border:1px solid var(--line);border-radius:999px;padding:8px 13px;background:var(--paper)}
+.seg{display:inline-flex}
+.seg button{display:inline-flex;align-items:center;height:30px;padding:0 .7rem;font:400 .88rem/1 var(--sans);border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink-2);cursor:pointer;white-space:nowrap}
+.seg button[aria-pressed="true"]{display:none}
+.seg button:hover,.theme:hover{color:var(--ink);border-color:var(--ink-3)}
+.theme{width:30px;height:30px;padding:0;font:400 .9rem/1 var(--sans);border:1px solid var(--line);border-radius:999px;background:var(--paper);color:var(--ink-2);cursor:pointer}
+.gh{display:inline-flex;align-items:center;height:30px;font:600 12.5px/1 var(--sans);text-decoration:none;color:var(--ink-2);border:1px solid var(--line);border-radius:999px;padding:0 13px;background:var(--paper)}
 .gh:hover{color:var(--ink);border-color:var(--ink-3)}
-.hubl{display:inline-flex;align-items:center;gap:6px;font:600 12.5px/1 var(--sans);text-decoration:none;color:var(--ink-2);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:8px 13px;background:var(--paper)}
-.hubl::before{content:"";width:.7em;height:.7em;flex:none;background:linear-gradient(currentColor,currentColor) 0 0/42% 42% no-repeat,linear-gradient(currentColor,currentColor) 100% 0/42% 42% no-repeat,linear-gradient(currentColor,currentColor) 0 100%/42% 42% no-repeat,linear-gradient(currentColor,currentColor) 100% 100%/42% 42% no-repeat}
+.hubl{display:inline-flex;align-items:center;gap:.42rem;height:30px;font:600 .84rem/1 var(--sans);text-decoration:none;color:var(--ink);white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:0 .8rem;background:var(--paper)}
+.hubl::before{content:"";width:.72em;height:.72em;flex:none;background:linear-gradient(currentColor,currentColor) 0 0/42% 42% no-repeat,linear-gradient(currentColor,currentColor) 100% 0/42% 42% no-repeat,linear-gradient(currentColor,currentColor) 0 100%/42% 42% no-repeat,linear-gradient(currentColor,currentColor) 100% 100%/42% 42% no-repeat}
 .hubl:hover{color:var(--ink);border-color:var(--ink-3)}
 .hero{padding:72px 0 56px;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:end}
 .kicker{font:600 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin:0 0 18px}
@@ -188,14 +191,16 @@ footer a:hover{text-decoration-color:var(--ink)}
     <span>AI-Assisted Handbooks</span>
   </a>
   <div class="tools">
-    <div class="seg" role="group" aria-label="Language">
-      <button type="button" data-set-lang="ko" aria-pressed="true">한국어</button>
-      <button type="button" data-set-lang="en" aria-pressed="false">English</button>
-    </div>
     <a class="hubl ko" href="https://bowonkwon.github.io/">공개 자료 허브</a><a class="hubl en" href="https://bowonkwon.github.io/en/">All public materials</a>
+    <button type="button" id="theme" class="theme" aria-label="밝게·어둡게 / Light or dark" title="밝게·어둡게 · Light or dark">◑</button>
+    <div class="seg" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ko" lang="ko" aria-pressed="true">한국어</button>
+      <button type="button" data-set-lang="en" lang="en" aria-pressed="false">English</button>
+    </div>
     <a class="gh" href="https://github.com/BowonKwon/AI-Assisted-Handbooks">GitHub ↗</a>
   </div>
 </header>
+<script>(function(){var r=document.documentElement,b=document.getElementById("theme");if(!b)return;var c=r.getAttribute("data-theme")||"";function show(){b.textContent=c==="dark"?"\u263e":c==="light"?"\u2600":"\u25d1"}show();b.addEventListener("click",function(){c=c===""?"light":c==="light"?"dark":"";if(c)r.setAttribute("data-theme",c);else r.removeAttribute("data-theme");try{if(c)localStorage.setItem("aah-theme",c);else localStorage.removeItem("aah-theme")}catch(e){}show()})})()</script>
 
 <section class="hero">
   <div>
